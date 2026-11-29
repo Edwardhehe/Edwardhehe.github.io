@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
     <meta charset="utf-8">
@@ -55,7 +55,7 @@
                     <div class="product-content">
                         <div class="product-title-row">
                             <h3>CAD 批量打印插件</h3>
-                            <span class="version">v1.15.10.1</span>
+                            <span class="version">v1.15.12</span>
                         </div>
                         <p>
                             同时支持<strong>中望 CAD</strong>与<strong>AutoCAD 2015-2027</strong>的批量打印与批量拆图插件。
@@ -67,7 +67,7 @@
                             <li>多格式输出 PDF、PNG、JPG、DWF、DWG，支持 CAD 原生预览；PDF 可合并并可选保留单页，合并文件自动加“_合并”后缀；可按对象线宽出图，CTB 颜色照常生效。</li>
                             <li>多文件批打支持按文件夹收集 DWG、空间快速勾选，UCS 图框不再打斜；可按源文件选择打印样式，支持图纸目录与清单编辑。</li>
                             <li>按图框拆 DWG：模型空间用 Wblock + XCLIP 裁剪写出轻量图，保留相交图元；自动安装 LA_pdf / LA_png / LA_jpg / LA_dwf。</li>
-                            <li>发布包分三组：中望 CAD、AutoCAD 2015-2024、AutoCAD 2025-2027。</li>
+                            <li>发布包分四组：中望 CAD 2025 及更新版本、中望 CAD 2024、AutoCAD 2015-2024、AutoCAD 2025-2027。ZWCAD 2024 请加载 BatchPlotter2024.dll，不要误用 2025 包中的 BatchPlotter.dll。</li>
                         </ul>
                         <div class="card-actions">
                             <a class="button primary" href="https://github.com/Edwardhehe/batchPrintZWCAD/releases/latest">下载最新版</a>
@@ -110,6 +110,22 @@
             </div>
             <div class="timeline">
 
+<article class="update-item">
+                    <time datetime="2026-11-29">2026-11-29</time>
+                    <div>
+                        <h3>CAD 批量打印插件 v1.15.12</h3>
+                        <p>新增 ZWCAD 2024 独立编译目标（BatchPlotter2024.dll）；目录图号可统一加前缀；支持按信息1分文件夹、分组合并 PDF，保存路径可指定文件夹和参数。修复合并时保留单个 PDF 不同步、签章设置点确定后存不上；并修正保存路径记忆被强制改成指定文件夹、占位符非法字符、合并 PDF 目录及空信息1归入未分组。</p>
+                        <a href="https://github.com/Edwardhehe/batchPrintZWCAD/releases/tag/v1.15.12">查看发布</a>
+                    </div>
+                </article>
+<article class="update-item">
+                    <time datetime="2026-11-13">2026-11-13</time>
+                    <div>
+                        <h3>CAD 批量打印插件 v1.15.11</h3>
+                        <p>图框库可配置签章槽位和二维码位置，出图后可为 PDF 打印签名、印章和二维码；通用型批打支持三点文字识别图签，生成目录可使用识别到的图号和图名。</p>
+                        <a href="https://github.com/Edwardhehe/batchPrintZWCAD/releases/tag/v1.15.11">查看发布</a>
+                    </div>
+                </article>
 <article class="update-item">
                     <time datetime="2026-10-29">2026-10-29</time>
                     <div>
